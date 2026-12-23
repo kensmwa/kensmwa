@@ -1,4 +1,4 @@
-<img align="left" width="240" <img width="500" height="283" alt="158008_gif 500×283 พิกเซล" src="https://github.com/user-attachments/assets/9d58b028-dcc9-4064-b240-9ed00448726b" />
+<img align="left" width="240"  width="500" height="283" alt="158008_gif 500×283 พิกเซล" src="https://github.com/user-attachments/assets/9d58b028-dcc9-4064-b240-9ed00448726b" />
 $\color{#ff85b3}\textsf{Hii hii my name is kensie or kenny I dont mind either !}$ <br>
 $\color{#ff85b3}\textsf{I have really bad social anxiety so I mostly wont interact unless you do first}$ <br>
 $\color{#ff85b3}\textsf{I am 14 years old so iwec if youre above the age 16 .}$ <br>

@@ -1,9 +1,6 @@
   <img src="https://komarev.com/ghpvc/?username=kensmwa&color=ff85b3&label=CUTIES" alt="Profile Views" />
 </p>
-<p align="center">
-  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31j6hreqbcnahxwu4p2sj2rcysmu&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31j6hreqbcnahxwu4p2sj2rcysmu&cover_image=true&theme=default&show_offline=false&background_color=ffcce1&interchange=true&profanity=false&hide_remaster=false&bar_color=ff9ec0">
-  </a>
+
 </p>
 <img align="left" width="410" alt="158008_gif 500×283 พิกเซล" src="https://github.com/user-attachments/assets/889a6007-7145-4e89-be1c-f5d1a3fed315" />
 

@@ -16,6 +16,6 @@ $\color{#ff85b3} \small\textsf{or cuddle w me I appreciate it !}$ <br>
 $\color{#ff85b3} \small\textsf{so if you see me sitting alone dont be}$ <br>
 $\color{#ff85b3} \small\textsf{scared to come up <3}$ <br>
 
-$\color{#ff85b3}\textsf{I am most times offtab or afk while on}$ <br>
-$\color{#ff85b3}\textsf{ponytown so I might not respond in time}$
+$\color{#ff85b3}\small\textsf{I am most times offtab or afk while on}$ <br>
+$\color{#ff85b3}\small\textsf{ponytown so I might not respond in time}$
 <br clear="left"/>

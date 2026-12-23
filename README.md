@@ -52,8 +52,7 @@ $\color{#ff85b3}\textsf{or super childish}$
 
 <img width="900" height="250" alt="pobrany plik (20)" src="https://github.com/user-attachments/assets/d2773f09-0078-49d0-beef-7a48d8ffc111" />
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kensmwa&color=ff85b3&label=CUTIES "alt="Profile Views" />
-</p>
+
 
 
 $\color{#ff85b3}\textbf{\textsf{before you interact :}}$

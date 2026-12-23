@@ -57,7 +57,13 @@ $\color{#ff85b3}\textsf{or super childish}$
 <img width="900" height="250" alt="pobrany plik (20)" src="https://github.com/user-attachments/assets/d2773f09-0078-49d0-beef-7a48d8ffc111" />
 <p align="center">
 
-
+align="right"
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31j6hreqbcnahxwu4p2sj2rcysmu&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31j6hreqbcnahxwu4p2sj2rcysmu&cover_image=true&theme=default&show_offline=false&background_color=ffcce1&interchange=true&profanity=false&hide_remaster=false&bar_color=ff9ec0">
+  </a>
+</p>
+<br clear="right"/>
 
 $\color{#ff85b3}\textbf{\textsf{before you interact :}}$
 

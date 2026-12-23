@@ -60,6 +60,7 @@ $\color{#ff85b3}\textsf{or super childish}$
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31j6hreqbcnahxwu4p2sj2rcysmu&redirect=true">
     <img align="right" width="320" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31j6hreqbcnahxwu4p2sj2rcysmu&cover_image=true&theme=natemoo-re&show_offline=false&background_color=ffcce1&interchange=true&profanity=false&hide_remaster=false&bar_color=ff9ec0">
   </a>
+  <br clear="right"/>
   <img align="right" width="320" src="https://github.com/user-attachments/assets/c9ff08c9-d403-43ff-8f92-3bb190bbb08a" />
 
 

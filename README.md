@@ -49,3 +49,23 @@ $\color{#ff85b3}\textsf{or super childish}$
 </p>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1500&pause=1000&color=FF85B3&size=28&center=true&width=900&lines=got+a+fragile+heart+;always+thought+you+knew+that;and+you+said+from+the+start;guess+thats+how+we+do+that;now+youre+stuck+in+the+past;im+tired+of+living+so+fast;its+not+the+plan;you+wouldnt+understand." alt="Typing SVG" /></a>
+
+<img width="900" height="250" alt="pobrany plik (20)" src="https://github.com/user-attachments/assets/d2773f09-0078-49d0-beef-7a48d8ffc111" />
+
+
+$\color{#ff85b3}\textbf{\textsf{before you interact :}}$
+
+$\color{#ff85b3}\textsf{I am a very sensitive person with strong mood swingsc}$
+
+$\color{#ff85b3}\textsf{I might get a little mean if im ina bad mood or overwhelmed :}$
+
+$\color{#ff85b3}\textsf{- so im sorry if I do upset you, I mostly never intend that}$
+
+$\color{#ff85b3}\textsf{- I am not good with controlling my anger  .}$
+
+$\color{#ff85b3}\textsf{- but I am mostly nice aslong as you are and you dont irritate me }$ <br>
+$\color{#ff85b3}\textsf{ I also tend to get stressed n overwhelmed when it gets crowded so ill probably move  .}$
+
+$\color{#ff85b3}\textsf{- i have like a massive fixation w loki and I yumeship w them }$ <br>
+$\color{#ff85b3}\textsf{so i will be very happy seeing a loki cosplay ! }$ <br>
+$\color{#ff85b3}\textsf{ my fixation is strong so if I make u uncomfy let me know . }$

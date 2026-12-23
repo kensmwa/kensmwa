@@ -51,7 +51,10 @@ $\color{#ff85b3}\textsf{or super childish}$
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1500&pause=1000&color=FF85B3&size=28&center=true&width=900&lines=got+a+fragile+heart+;always+thought+you+knew+that;and+you+said+from+the+start;guess+thats+how+we+do+that;now+youre+stuck+in+the+past;im+tired+of+living+so+fast;its+not+the+plan;you+wouldnt+understand." alt="Typing SVG" /></a>
 
 <img width="900" height="250" alt="pobrany plik (20)" src="https://github.com/user-attachments/assets/d2773f09-0078-49d0-beef-7a48d8ffc111" />
-![](https://komarev.com/ghpvc/?username=kensmwa)
+<p align="center">
+  <img src=https://komarev.com/ghpvc/?username=kensmwa)&color=ff85b3"alt="Profile Views" />
+</p>
+
 
 $\color{#ff85b3}\textbf{\textsf{before you interact :}}$
 

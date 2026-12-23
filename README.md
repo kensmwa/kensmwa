@@ -45,8 +45,6 @@ $\color{#ff85b3}\textsf{or super childish}$
 
 <p align="center">
 
-$\color{#ff85b3}\textsf{anyway thats probably all .. probably ! so pls pls dont be afraid to come up to me}$ <br>
-$\color{#ff85b3}\textsf{I NEED FRIENDS ! ! ! PREFERABLY ONES THAT DONT GHOST ME AFTER A DAY !}$
 
 </p>
 

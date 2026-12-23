@@ -16,4 +16,4 @@ $\color{#ff85b3}\textsf{I am most times offtab or afk so I might not respond in 
 
 <br clear="left"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1500&pause=1000&color=FF85B3&width=435&lines=call+you+up+on+a+tuesday;say+%22whats+up%3F%22;babe+its+too+late;whyd+you+have+to+be+so+complicated%3F;cause+im+not+sure;if+ive+seen+you+before;you+looked+familiar;when+I+saw+you;we+go+together+like+the;gum+on+my+shoes;we+make+out%2C+we+make+out;when+its+too+late;we+go+out%2C+we+go+out;on+a+tuesday" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1500&pause=1000&color=FF85B3&width=435&lines=call+you+up+on+a+tuesday;say+%22whats+up%3F%22;babe+its+too+late;whyd+you+have+to+be+so+complicated%3F;cause+im+not+sure+if+ive+seen+u+before;you+looked+familiar+when+I+saw+u;we+go+together+like+the+gum+on+my+shoes;we+make+out%2C+we+make+out;when+its+too+late;we+go+out%2C+we+go+out;on+a+tuesday+!" alt="Typing SVG" /></a>

@@ -20,12 +20,11 @@ $\color{#ff85b3}\textsf{I am most times offtab or afk so I might not respond in 
 
 <img width="900" height="281" alt="Kyubey gif" src="https://github.com/user-attachments/assets/84323d42-b431-4b51-bc55-51b522e9bc17" />
 
-<img align="right" width="410" alt="158008_gif 500×283 พิกเซล" src="https://github.com/user-attachments/assets/c31e33fe-153d-4a2e-86a4-dcf938327fe5" />
+<img align="right" width="380" alt="Madoka Plush" src="https://github.com/user-attachments/assets/f9369f2d-190d-4f53-ae6a-6bbc5750edd5" />
 
 $\color{#ff85b3}\textbf{\textsf{DNI list :}}$
 
-$\color{#ff85b3}\textsf{eem mostly just basic dni like}$ <br>
-$\color{#ff85b3}\textsf{racists homophobes etc etc}$
+$\color{#ff85b3}\textsf{eem mostly just basic dni like racists homophobes etc etc}$
 
 $\color{#ff85b3}\textsf{but more personal dni list is :}$
 
@@ -33,13 +32,11 @@ $\color{#ff85b3}\textsf{- ragebaiters please yes it does work on me}$
 
 $\color{#ff85b3}\textsf{- roleplayers dont rp w me unless I gave u permission .}$
 
-$\color{#ff85b3}\textsf{- if u see me just hanging out w my friends and}$ <br>
-$\color{#ff85b3}\textsf{JOKINGLY insulting eachother dont step in or}$ <br>
-$\color{#ff85b3}\textsf{butt in seriously its just annoying .}$
+$\color{#ff85b3}\textsf{- if u see me just hanging out w my friends and JOKINGLY insulting}$ <br>
+$\color{#ff85b3}\textsf{eachother dont step in or butt in seriously its just annoying .}$
 
-$\color{#ff85b3}\textsf{- personally I mostly enjoy talking to people my age}$ <br>
-$\color{#ff85b3}\textsf{more but I wont mind all that much if youre younger}$ <br>
-$\color{#ff85b3}\textsf{or older aslong as youre not weird or super childish}$
+$\color{#ff85b3}\textsf{- personally I mostly enjoy talking to people my age more but I wont}$ <br>
+$\color{#ff85b3}\textsf{mind all that much if youre younger or older aslong as youre not weird}$ <br>
+$\color{#ff85b3}\textsf{or super childish}$
 
 <br clear="right"/>
-

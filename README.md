@@ -40,3 +40,13 @@ $\color{#ff85b3}\textsf{mind all that much if youre younger or older aslong as y
 $\color{#ff85b3}\textsf{or super childish}$
 
 <br clear="right"/>
+
+<img width="900" alt="Banner" src="https://github.com/user-attachments/assets/670ccdf9-ddba-4e2f-a7b5-8f8ef63ab0a9" />
+
+<p align="center">
+
+$\color{#ff85b3}\textsf{anyway thats probably all .. probably ! so pls pls dont be afraid to come up to me}$ <br>
+$\color{#ff85b3}\textsf{I NEED FRIENDS ! ! ! PREFERABLY ONES THAT DONT GHOST ME AFTER A DAY T\_T}$
+
+</p>
+

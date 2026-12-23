@@ -1,9 +1,9 @@
-<table>
-  <tr>
-    <td>
-      <img width="500" alt="158008_gif 500×283 พิกเซล" src="https://github.com/user-attachments/assets/97c69ace-dc81-4303-aec4-e67062245a2d" />
-</td>
-<td>
+<img align="left" width="500" alt="158008_gif 500×283 พิกเซล" src="https://github.com/user-attachments/assets/889a6007-7145-4e89-be1c-f5d1a3fed315" />
+
+<img src="https://demolab.com" alt="Bio" />
+
+<br clear="left"/>
+
 
 $\color{#ff85b3}\textsf{Hii hii my name is kensie or kenny}$ <br>
 $\color{#ff85b3}\textsf{I dont mind either !}$ <br>

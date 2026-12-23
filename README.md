@@ -2,9 +2,8 @@
   <tr>
     <td>
       <img width="500" alt="158008_gif 500×283 พิกเซล" src="https://github.com/user-attachments/assets/97c69ace-dc81-4303-aec4-e67062245a2d" />
-
-    </td>
-    <td>
+</td>
+<td>
 
 $\color{#ff85b3}\textsf{Hii hii my name is kensie or kenny}$ <br>
 $\color{#ff85b3}\textsf{I dont mind either !}$ <br>

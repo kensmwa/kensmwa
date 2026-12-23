@@ -50,4 +50,4 @@ $\color{#ff85b3}\textsf{I NEED FRIENDS ! ! ! PREFERABLY ONES THAT DONT GHOST ME 
 
 </p>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1500&pause=1000&color=FF85Bsize=28&center=true3&width=900&lines=got+a+fragile+heart+;always+thought+you+knew+that;and+you+said+from+the+start;guess+thats+how+we+do+that;now+youre+stuck+in+the+past;im+tired+of+living+so+fast;its+not+the+plan;you+wouldnt+understand." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1500&pause=1000&color=FF85B3&size=28&center=true&width=900&lines=got+a+fragile+heart+;always+thought+you+knew+that;and+you+said+from+the+start;guess+thats+how+we+do+that;now+youre+stuck+in+the+past;im+tired+of+living+so+fast;its+not+the+plan;you+wouldnt+understand." alt="Typing SVG" /></a>

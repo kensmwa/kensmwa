@@ -1,4 +1,4 @@
-<img align="left" width="380" alt="158008_gif 500×283 พิกเซล" src="https://github.com/user-attachments/assets/889a6007-7145-4e89-be1c-f5d1a3fed315" />
+<img align="left" width="500" alt="158008_gif 500×283 พิกเซล" src="https://github.com/user-attachments/assets/889a6007-7145-4e89-be1c-f5d1a3fed315" />
 
 
 $\color{#ff85b3} \small\textsf{Hii hii my name is kensie or kenny}$ <br>

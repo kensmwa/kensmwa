@@ -82,3 +82,24 @@ $\color{#ff85b3}\textsf{so i will be very happy seeing a loki cosplay ! }$ <br>
 $\color{#ff85b3}\textsf{ my fixation is strong so if I make u uncomfy let me know . }$
 
 <br clear="right"/>
+
+</p>
+<img align="left" width="410" alt="158008_gif 500×283 พิกเซล" src="https://github.com/user-attachments/assets/78d32d79-0407-4e4d-8ae6-7d689e251c8a" />
+
+$\color{#ff85b3}\textsf{ feel free to compliment my ponies , but please do not }$
+$\color{#ff85b3}\textsf{ copy or take inspo without permission ! }$
+
+ $\color{#ff85b3}\textsf{ i am looking for friends so come up freely ,}$ <br>
+ $\color{#ff85b3}\textsf{ UNLESS my name says dni !}$
+
+$\color{#ff85b3}\textsf{ I play games such as roblox , fortnite , marvel rivals , overwatch}$
+$\color{#ff85b3}\textsf{ but I mostly enjoy story games the most ! ^ _ ^}$
+
+$\color{#ff85b3}\textsf{ I am mostly chill aand do not mind people coming up to me  }$ <br>
+$\color{#ff85b3}\textsf{ though please dont be weird if we dont know eachother .}$
+
+$\color{#ff85b3}\textsf{ I dont like being involved in any drama at all}$
+
+$\color{#ff85b3}\textsf{ im mostly afk/ offtab so if u want any of my socials whisper me ! <3 }$
+
+<br clear="left"/>

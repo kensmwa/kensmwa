@@ -109,9 +109,9 @@ $\color{#ff85b3}\textsf{ im mostly afk/ offtab so if u want any of my socials wh
   <img align="right" width="320" src="https://github.com/user-attachments/assets/328f7a30-17fa-4432-a7b7-a2204a159842" />
 
 
-$\color{#ff85b3}\textbf{\textsf{ anyway thats all ! :}}$
+$\color{#ff85b3}\textbf{\textsf{ anyway thats all !}}$
 
-$\color{#ff85b3}\textsf{ thank u so much for reading }$
+$\color{#ff85b3}\textsf{ thank u so much for reading}$
 
-$\color{#ff85b3}\textsf{ and have a nice day !! :}$
+$\color{#ff85b3}\textsf{ and have a nice day !!}$
 

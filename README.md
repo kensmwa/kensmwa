@@ -106,7 +106,7 @@ $\color{#ff85b3}\textsf{ im mostly afk/ offtab so if u want any of my socials wh
 
 
   <br clear="right"/>
-  <img align="right" width="320" src="https://github.com/user-attachments/assets/328f7a30-17fa-4432-a7b7-a2204a159842" />
+  <img align="right" width="320" src="https://github.com/user-attachments/assets/940af144-8874-405d-a155-c9be9aaff4ad" />
 
 
 $\color{#ff85b3}\textbf{\textsf{ anyway thats all !}}$
